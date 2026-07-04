@@ -1,4 +1,4 @@
-# Group5COMP308Project
+# COMP308 Final Project
 
 An AI-driven community engagement platform built with a microservices architecture using Node.js, GraphQL, React, and Apollo Federation. This project is part of COMP308 at Centennial College.
 
@@ -11,7 +11,7 @@ root/
 │   ├── user-app/                               # Frontend micro-app for user features
 │   └── community-app/                          # Frontend micro-app for community features
 ├── server/
-│   ├── microservices/s
+│   ├── microservices/
 │   │   ├── auth-service/                       # Auth microservice
 │   │   └── community-engagement-service/       # Community microservice
 │   │   └── business-event-service/             # Business and Event microservice
